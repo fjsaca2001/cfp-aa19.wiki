@@ -1,5 +1,5 @@
-![GitHub](https://www.redeszone.net/app/uploads/2013/03/Git-Logo.png?x=40)
-Los pasos a seguir para crear una cuenta GIT son:
+![GitHub](https://www.redeszone.net/app/uploads/2013/03/Git-Logo.png?x=80)
+# Los pasos a seguir para crear una cuenta GIT son:
 # Paso 1
 *ingresar a tu cuenta GITHUB
 # Paso 2
